@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0058-length-of-last-word) |
 ## Array
 |  |
@@ -36,10 +37,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0206-reverse-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/dharsiddharth711-pixel/LeetCode_soln./tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
